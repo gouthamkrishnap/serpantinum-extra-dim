@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "goutham.extra-dim",
+  "name": "@name",
+  "version": "1.0.0",
+  "description": "@description",
+  "authors": ["gouthamkrishnap"],
+  "license": "MIT",
+  "homepage": "https://github.com/gouthamkrishnap/serpantinum-extra-dim",
+  "tags": ["display", "brightness", "dim", "night"],
+  "serpantinum": ">=2.8.3",
+  "api": 1,
+  "icon": "󰃞",
+  "i18n": "i18n",
+  "permissions": ["exec"],
+  "programs": ["serpantinum", "serpantinum-gamma", "gdbus", "env"]
+}

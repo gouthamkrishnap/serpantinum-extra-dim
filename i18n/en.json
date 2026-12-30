@@ -1,0 +1,13 @@
+{
+  "name": "Extra dim",
+  "description": "Dim a screen below its lowest brightness",
+  "title": "Extra dim",
+  "desc": "Dim the screen below its lowest brightness",
+  "intensity": "Intensity",
+  "intensity_desc": "How much darker the screen gets",
+  "no_exec": "Allow running programs to use this",
+  "missing": "Not installed:",
+  "unknown_screen": "Unknown screen, use one of:",
+  "bad_level": "Give a level from 0 to 100",
+  "bad_step": "Give a step such as 10 or -10"
+}
