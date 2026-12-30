@@ -14,5 +14,8 @@
   "i18n": "i18n",
   "permissions": ["exec"],
   "programs": ["serpantinum", "serpantinum-gamma", "gdbus", "env"],
-  "main": "Main.qml"
+  "main": "Main.qml",
+  "contributes": {
+    "settingsCards": [{ "id": "dim", "page": "display", "file": "DimCard.qml" }]
+  }
 }
