@@ -32,6 +32,7 @@ SettingsCard {
             section: screenName
             searchKeywords: "extra dim brightness darker night " + screenName
             icon: "󰃞"
+            iconTextColor: card.plugin.theme.subtext0
             title: card.plugin.t("title", "Extra dim") + " · " + screenName
             description: problem || card.plugin.t("desc", "Dim the screen below its lowest brightness")
             expanded: dimOn
